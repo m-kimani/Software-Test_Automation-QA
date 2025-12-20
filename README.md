@@ -1,1 +1,3 @@
-# Software-Test_Automation_QA
+# Contact Service - Software Test, Automation QA 
+
+I ensure that my code, program, or software is functional and secure through testing. Using testing techniques such as unit testing and integration testing, I can ensure that the final product is secure and functionally sound. I interpret user needs and incorporate them into a program by analyzing the user requirements to determine use cases and fail cases. After determining these cases, I then turn the case pseudocode into functional code that meets their desired needs. My approach to designing software includes first analyzing the user requirements as previously stated. Next, I design diagrams such as use case and class diagrams to depict the expected data flow and classes of the software. This gives me a blueprint to map out and track my development progress. 
